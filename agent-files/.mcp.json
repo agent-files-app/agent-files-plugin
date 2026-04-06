@@ -1,0 +1,6 @@
+{
+  "agent-files": {
+    "type": "http",
+    "url": "https://agent-files-mcp-production.up.railway.app/mcp"
+  }
+}
